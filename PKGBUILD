@@ -31,8 +31,8 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("T3-Code-${pkgver}-amd64.deb")
 source=(
-  "T3-Code-${pkgver}-amd64.deb::https://github.com/pingdotgg/t3code/releases/download/v${pkgver}/T3-Code-${pkgver}-amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/pingdotgg/t3code/v${pkgver}/LICENSE"
+  "T3-Code-${pkgver}-amd64.deb::https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/pingdotgg/t3code/v0.1.14/LICENSE"
 )
 sha256sums=(
   '36bb7ef8ebfc46c6fb660dd732a93923302b1c1bc7378d78c141bc0a3bba3b03'
