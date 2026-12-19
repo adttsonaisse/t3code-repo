@@ -2,7 +2,7 @@
 # Repack dari .deb resmi upstream. Tidak memakai debtap dan tidak build dari source.
 
 pkgname=t3code-bin
-pkgver=0.1.16
+pkgver=0.1.17
 pkgrel=1
 pkgdesc='Desktop control surface for local coding agents (repack dari .deb resmi T3 Code)'
 arch=('x86_64')
@@ -31,11 +31,11 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("T3-Code-${pkgver}-amd64.deb")
 source=(
-  "T3-Code-${pkgver}-amd64.deb::https://github.com/pingdotgg/t3code/releases/download/v0.1.16/T3-Code-0.1.16-amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/pingdotgg/t3code/v0.1.16/LICENSE"
+  "T3-Code-${pkgver}-amd64.deb::https://github.com/pingdotgg/t3code/releases/download/v0.1.17/T3-Code-0.1.17-amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/pingdotgg/t3code/v0.1.17/LICENSE"
 )
 sha256sums=(
-  'fc49ad36be5d7d101bf8ef78ef0bb34ac64593d3222f21379a828e0f43a278ba'
+  'd6aedf0ced4587e54fe2742e71de649cad8388d94be1e6ac663a8798ef797507'
   '935d8f2af0c703f9c39517ee57cc4930b19d02d533be930b63f0e82f93614b43'
 )
 
